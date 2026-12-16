@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.*
+*.local
+*.local.json
+.wrangler/
+.DS_Store
+video_work/
+CODEX_UI_BRIEF.md
+HACKQUEST_SUBMISSION_PACKET.md
+scripts/qa_live_prod.py
+
+qa_shots/
+
